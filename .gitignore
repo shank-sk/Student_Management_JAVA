@@ -1,0 +1,27 @@
+# Maven
+/target/
+
+# IDE
+/.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+hs_err_pid*
+
+# Local environment files
+.env
+.env.*
+
+# Java compiled artifacts
+*.class
+
+# Backup/temp files
+*.tmp
+*.swp
+*~
